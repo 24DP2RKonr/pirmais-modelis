@@ -1,0 +1,6 @@
+Datu kopa: Heart Disease (UCI Machine Learning Repository, ID 45)
+Lapa: https://archive.ics.uci.edu/dataset/45/heart+disease
+Faila saite: https://archive.ics.uci.edu/static/public/45/data.csv
+Lejupielādes datums: 30.11.2026.
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Fails data.csv ir saglabāts tieši tāds, kāds tika lejupielādēts.
